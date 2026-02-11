@@ -1,0 +1,30 @@
+{
+  "name": "2024.11.161-uc9-sequelize-migrations",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start":"node --watch index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vlimap/2024.11.161-UC9-sequelize-migrations.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/vlimap/2024.11.161-UC9-sequelize-migrations/issues"
+  },
+  "homepage": "https://github.com/vlimap/2024.11.161-UC9-sequelize-migrations#readme",
+  "devDependencies": {
+    "sequelize-cli": "^6.6.5"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.4",
+    "express": "^5.2.1",
+    "sequelize": "^6.37.7",
+    "sqlite3": "^5.1.7"
+  }
+}
