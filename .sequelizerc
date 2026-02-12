@@ -1,9 +1,8 @@
 // .sequelizerc
-
-import path from 'path';
+const { resolve } = require('node:path');
 
 module.exports = {
-  config: path.resolve('src','config','database.json'),
-  'seeders-path': path.resolve('src','db', 'seeders'),
-  'migrations-path': path.resolve('src','db', 'migrations'),
+    config: resolve('src', 'config', 'config.json'),
+    'seeders-path': resolve('src', 'db', 'seeders'),
+    'migrations-path': resolve('src', 'db', 'migrations')
 };
